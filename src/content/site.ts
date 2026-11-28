@@ -7,9 +7,9 @@ export const site = {
   linkedinUrl: "https://www.linkedin.com/in/alex-philip-berger-57a86948/",
   linkedinLabel: "LinkedIn",
   hero: {
-    eyebrow: "Alex Berger Consulting",
-    title: "Data & AI, taken through to production.",
-    lead: "I combine consulting experience, product thinking and hands-on software engineering to turn business opportunities into working solutions.",
+    eyebrow: "Data & AI to production",
+    title: "AI that takes over heavy, manual knowledge work, so it can be traced and trusted.",
+    lead: "I help midsize companies with case handling and back office work. When skilled people spend too much time reading, sorting and assessing cases and documents, I build a solution that takes on that heavy work and can actually reach production.",
     cta: "Get in touch",
   },
   situations: {
