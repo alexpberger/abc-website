@@ -45,19 +45,19 @@ export const site = {
     label: "Experience",
     items: [
       {
-        title: "10+ years",
-        subtitle: "Across Data, Analytics & AI",
-        body: "Experience across consulting, banking, the public sector and commercial organisations.",
+        title: "Vurderingsstyrelsen",
+        subtitle: "Digitalising Danish property assessments",
+        body: "Delivered Data & AI consulting for UFST and Vurderingsstyrelsen, building and maintaining production software, data workflows and analytics, and later joined Vurderingsstyrelsen as Chefkonsulent.",
       },
       {
-        title: "Production AI",
-        subtitle: "Data to intelligent systems",
-        body: "From data pipelines and predictive models to production\u2011ready AI applications and agents.",
+        title: "BearingPoint",
+        subtitle: "Generative and agentic AI",
+        body: "Advised clients on Data & AI strategy, solution design and end\u2011to\u2011end delivery, and built production\u2011grade AI solutions spanning generative AI, agentic systems, APIs and cloud integration.",
       },
       {
-        title: "End-to-end delivery",
-        subtitle: "Strategy through implementation",
-        body: "Combining consulting, product ownership and hands\u2011on software engineering.",
+        title: "Nykredit",
+        subtitle: "From developer to Product Owner",
+        body: "Trained and deployed models that classify documents, extract information and check documents against requirements, delivered as secured APIs. Later led the Advanced Analytics team as Product Owner.",
       },
     ],
     certification:
