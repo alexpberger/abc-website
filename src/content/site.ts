@@ -66,7 +66,7 @@ export const site = {
   demo: {
     label: "Demo",
     title: "A practical example",
-    body: "An AI application for analysing documents and supporting complex investigations.",
+    body: "An AI application that investigates a fictional loan application across scattered documents, citing its sources.",
     cta: "Explore the demo",
     href: "https://demo.alexbergerconsulting.dk",
   },
@@ -74,7 +74,7 @@ export const site = {
     id: "contact",
     label: "Contact",
     title: "Let's talk",
-    lead: "Have a project, opportunity or idea you'd like to discuss? Get in touch at",
+    lead: "Do you have case handling or back office work that takes too much skilled time? Get in touch at",
     follow: ", or connect with me on",
   },
   footer: {

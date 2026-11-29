@@ -21,9 +21,9 @@ export function Contact() {
             <hr className={section.rule} />
             <div>
               <p className={`${section.copy} ${styles.copy}`}>
-                {site.demo.body.replace(/complex investigations\.$/, "")}
+                {site.demo.body.replace(/citing its sources\.$/, "")}
                 <span className={styles.sameLine}>
-                  complex investigations.{" "}
+                  citing its sources.{" "}
                   <a
                     className={styles.link}
                     href={site.demo.href}
