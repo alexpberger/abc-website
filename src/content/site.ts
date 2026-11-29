@@ -17,19 +17,19 @@ export const site = {
     label: "How I can help",
     items: [
       {
-        verb: "Accelerate",
-        object: "delivery",
-        body: "Help move Data & AI initiatives forward with additional technical capacity, expertise and sustained momentum.",
+        verb: "Understand",
+        object: "the case",
+        body: "Gather and read information across documents, emails and systems, and pull out what matters, with a source behind every point.",
       },
       {
-        verb: "Build",
-        object: "Data & AI solutions",
-        body: "Design and build data pipelines, analytical models, applications and AI products that work in production.",
+        verb: "Assess",
+        object: "and recommend",
+        body: "Check against rules, policies and earlier cases, and give a reasoned recommendation that a person can verify and stand behind.",
       },
       {
-        verb: "Automate",
-        object: "complex work",
-        body: "Use AI-powered workflows and agents to automate complex, information-intensive work at scale.",
+        verb: "Act",
+        object: "in your systems",
+        body: "Agents that carry out the next steps in the systems you already use (MCP), with a human in the loop where it matters.",
       },
     ],
   },
