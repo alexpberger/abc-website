@@ -9,7 +9,7 @@ export const site = {
   hero: {
     eyebrow: "Data & AI to production",
     title: "AI that takes over heavy, manual knowledge work, so it can be traced and trusted.",
-    lead: "I help midsize companies with case handling and back office work. When skilled people spend too much time reading, sorting and assessing cases and documents, I build a solution that takes on that heavy work and can actually reach production.",
+    lead: "I help mid\u2011sized companies with case handling and back office work. When skilled people spend too much time reading, sorting and assessing cases and documents, I build a solution that takes on that heavy work and can actually reach production.",
     cta: "Get in touch",
   },
   situations: {
@@ -88,7 +88,7 @@ export const site = {
     ],
   },
   navigation: [
-    { href: "#work", label: "Work" },
+    { href: "#work", label: "How it works" },
     { href: "#about", label: "About" },
     { href: "#experience", label: "Experience" },
     { href: "#contact", label: "Contact" },
