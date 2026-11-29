@@ -14,7 +14,7 @@ export const site = {
   },
   situations: {
     id: "work",
-    label: "How I can help",
+    label: "How it works",
     items: [
       {
         verb: "Understand",
