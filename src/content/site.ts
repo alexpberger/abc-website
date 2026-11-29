@@ -19,7 +19,7 @@ export const site = {
       {
         verb: "Understand",
         object: "the case",
-        body: "Gather and read information across documents, emails and systems, and pull out what matters, with a source behind every point.",
+        body: "Read information across documents, case files and systems, and pull out what matters, with a source behind every point.",
       },
       {
         verb: "Assess",
@@ -29,14 +29,14 @@ export const site = {
       {
         verb: "Act",
         object: "in your systems",
-        body: "Agents that carry out the next steps in the systems you already use (MCP), with a human in the loop where it matters.",
+        body: "Agents that carry out the next steps in the systems you already use, with a human in the loop where it matters.",
       },
     ],
   },
   introduction: {
     id: "about",
     label: "About",
-    body: "I'm Alex Berger, an independent Data & AI consultant with 10+ years of experience across consulting, banking, the public sector and technology. I combine consulting experience, product thinking and hands\u2011on software engineering. Technically, I work with agentic AI and RAG, from controlled workflows with AI steps to agents that work independently towards an outcome. With AI, getting to a convincing prototype is fast. The hard part is the last stretch: architecture, reliability, evaluation, security and governance. That is where I put my attention, so the solution reaches production and keeps working.",
+    body: "I'm Alex Berger, an independent Data & AI consultant with 10+ years of experience across consulting, banking, the public sector and technology. I combine consulting experience, product thinking and hands\u2011on software engineering. Technically, I work with agentic AI, RAG and MCP, from controlled workflows with LLM steps to agents that work independently towards an outcome. With AI\u2011assisted development, getting to a convincing prototype is fast. The hard part is the last stretch: architecture, reliability, evaluation, security and governance. That is where I put my attention, so the solution reaches production and keeps working.",
     engagement:
       "I can join an existing team as technical expertise, work as an ongoing Data & AI partner, or take responsibility for a specific development project.",
   },
@@ -51,8 +51,8 @@ export const site = {
       },
       {
         title: "BearingPoint",
-        subtitle: "Generative and agentic AI",
-        body: "Advised clients on Data & AI strategy, solution design and end\u2011to\u2011end delivery, and built production\u2011grade AI solutions spanning generative AI, agentic systems, APIs and cloud integration.",
+        subtitle: "Generative and agentic AI consulting",
+        body: "Advised clients on Data & AI strategy, solution design and end\u2011to\u2011end delivery, and built production\u2011grade AI solutions spanning generative AI, agentic systems, APIs, cloud integration and application development.",
       },
       {
         title: "Nykredit",
