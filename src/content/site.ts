@@ -47,7 +47,7 @@ export const site = {
       {
         title: "Vurderingsstyrelsen",
         subtitle: "Digitalising Danish property assessments",
-        body: "Delivered Data & AI consulting for UFST and Vurderingsstyrelsen, building and maintaining production software, data workflows and analytics, and later joined Vurderingsstyrelsen as Chefkonsulent.",
+        body: "As an independent consultant, delivered Data & AI work for UFST and Vurderingsstyrelsen, building and maintaining production software, data workflows and analytics, and later joined Vurderingsstyrelsen as Chefkonsulent.",
       },
       {
         title: "BearingPoint",
