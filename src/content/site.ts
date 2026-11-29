@@ -57,7 +57,7 @@ export const site = {
       {
         title: "Nykredit",
         subtitle: "From developer to Product Owner",
-        body: "Trained and deployed models that classify documents, extract information and check documents against requirements, delivered as secured APIs. Later led the Advanced Analytics team as Product Owner.",
+        body: "Trained and deployed models that classify documents, extract information and check documents against requirements, speeding up case handling through secured APIs. Later led the Advanced Analytics team as Product Owner.",
       },
     ],
     certification:
