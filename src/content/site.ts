@@ -7,9 +7,9 @@ export const site = {
   linkedinUrl: "https://www.linkedin.com/in/alex-philip-berger-57a86948/",
   linkedinLabel: "LinkedIn",
   hero: {
-    eyebrow: "Data & AI to production",
+    eyebrow: "Independent Data & AI consultant",
     title: "AI that takes over heavy, manual knowledge work, so it can be traced and trusted.",
-    lead: "I help mid\u2011sized companies with case handling and back office work. When skilled people spend too much time reading, sorting and assessing documents, I build solutions that take over that work and reach production.",
+    lead: "I help mid\u2011sized companies with case handling and back\u2011office work. When skilled people spend too much time finding, sorting and assessing information, I build solutions that take on that work and put them into production.",
     cta: "Get in touch",
   },
   situations: {
@@ -19,7 +19,7 @@ export const site = {
       {
         verb: "Understand",
         object: "the case",
-        body: "Read information across documents, case files and systems, and pull out what matters, with a source behind every point.",
+        body: "Read information across documents, case files and systems, and pull out what matters, with a source for every finding.",
       },
       {
         verb: "Assess",
@@ -29,16 +29,16 @@ export const site = {
       {
         verb: "Act",
         object: "in your systems",
-        body: "Agents that carry out the next steps in the systems you already use, with a human in the loop where it matters.",
+        body: "Agents carry out the next steps in the systems you already use, with a human in the loop wherever it matters.",
       },
     ],
   },
   introduction: {
     id: "about",
     label: "About",
-    body: "I'm Alex Berger, an independent Data & AI consultant with 10+ years of experience across consulting, banking, the public sector and technology. I combine consulting experience, product thinking and hands\u2011on software engineering. Technically, I work with agentic AI, RAG and MCP, from controlled workflows with LLM steps to agents that work independently towards an outcome. With AI\u2011assisted development, getting to a convincing prototype is fast. The hard part is the last stretch: architecture, reliability, evaluation, security and governance. That is where I put my attention, so the solution reaches production and keeps working.",
+    body: "I'm Alex Berger, an independent Data & AI consultant with 10+ years of experience across consulting, banking, the public sector and technology. I combine consulting experience, product thinking and hands\u2011on software engineering. Technically, I work with agentic AI, RAG and MCP. My work ranges from controlled workflows with LLM steps to agents that work independently towards a defined outcome. With AI\u2011assisted development, getting to a convincing prototype is fast. The hard part is the last stretch: architecture, reliability, evaluation, security, governance and adoption. That is where I put my attention, so the solution reaches production, creates real value, and keeps working.",
     engagement:
-      "I can join an existing team as technical expertise, work as an ongoing Data & AI partner, or take responsibility for a specific development project.",
+      "I can deliver a specific development project, work as an ongoing Data & AI partner, or bring technical expertise to an existing team.",
   },
   credentials: {
     id: "experience",
@@ -46,7 +46,7 @@ export const site = {
     items: [
       {
         title: "Vurderingsstyrelsen",
-        subtitle: "Digitalising Danish property assessments",
+        subtitle: "Danish property assessments",
         body: "As an independent consultant, delivered Data & AI work for UFST and Vurderingsstyrelsen, building and maintaining production software, data workflows and analytics, and later joined Vurderingsstyrelsen as Chefkonsulent.",
       },
       {
@@ -57,7 +57,7 @@ export const site = {
       {
         title: "Nykredit",
         subtitle: "From developer to Product Owner",
-        body: "Trained and deployed models that classify documents, extract information and check documents against requirements, speeding up case handling through secured APIs. Later led the Advanced Analytics team as Product Owner.",
+        body: "Trained and deployed models that classify documents, extract information and check documents against requirements, speeding up case handling through secure APIs. Later led the Advanced Analytics team as Product Owner.",
       },
     ],
     certification:
@@ -74,7 +74,7 @@ export const site = {
     id: "contact",
     label: "Contact",
     title: "Let's talk",
-    lead: "Do you have case handling or back office work that takes too much skilled time? Get in touch at",
+    lead: "Do you have case handling or back\u2011office work that takes too much skilled time? Get in touch at",
     follow: ", or connect with me on",
   },
   footer: {
