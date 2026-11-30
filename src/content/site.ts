@@ -36,7 +36,7 @@ export const site = {
   introduction: {
     id: "about",
     label: "About",
-    body: "I'm Alex Berger, an independent Data & AI consultant with 10+ years of experience across consulting, banking, the public sector and technology. I combine consulting experience, product thinking and hands\u2011on software engineering. Technically, I work with agentic AI, RAG and MCP. My work ranges from controlled workflows with LLM steps to agents that work independently towards a defined outcome. With AI\u2011assisted development, getting to a convincing prototype is fast. The hard part is the last stretch: architecture, reliability, evaluation, security, governance and adoption. That is where I put my attention, so the solution reaches production, creates real value, and keeps working.",
+    body: "I'm Alex Berger, an independent Data & AI consultant with 10+ years of experience across consulting, banking, the public sector and technology. I combine consulting experience, product thinking and hands\u2011on software engineering. Technically, I work with agentic AI, RAG and MCP. My work ranges from controlled workflows with LLM steps to agents that work independently towards a defined outcome. With AI\u2011assisted development, getting to a convincing prototype is fast. The hard part is the last stretch: architecture, reliability, evaluation, security, governance and adoption. That is where I put my attention, so the solution reaches production, creates real value and keeps working.",
     engagement:
       "I can deliver a specific development project, work as an ongoing Data & AI partner, or bring technical expertise to an existing team.",
   },
