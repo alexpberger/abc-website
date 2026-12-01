@@ -56,3 +56,37 @@
 .nav a.contact:hover {
   color: #243a30;
 }
+
+.language {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.language button {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--ink-muted);
+  font-family: inherit;
+  font-size: 0.95rem;
+  font-weight: 600;
+  line-height: inherit;
+  cursor: pointer;
+}
+
+.language button:hover,
+.language button.languageCurrent {
+  color: var(--ink);
+}
+
+.language button:focus-visible {
+  outline: 1px solid var(--accent);
+  outline-offset: 3px;
+}
+
+.language span {
+  color: var(--ink-muted);
+  font-size: 0.95rem;
+  font-weight: 600;
+}

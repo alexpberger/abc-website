@@ -1,10 +1,12 @@
-import { site } from "../content/site";
+import { useLanguage } from "../content/language";
 import layout from "../styles/layout.module.css";
 import section from "../styles/section.module.css";
 
 import styles from "./Credentials.module.css";
 
 export function Credentials() {
+  const { site } = useLanguage();
+
   return (
     <section
       className={`${section.block} ${section.ruled}`}

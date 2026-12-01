@@ -1,9 +1,11 @@
-import { site } from "../content/site";
+import { useLanguage } from "../content/language";
 import section from "../styles/section.module.css";
 
 import styles from "./Situations.module.css";
 
 export function Situations() {
+  const { site } = useLanguage();
+
   return (
     <section
       className={section.block}

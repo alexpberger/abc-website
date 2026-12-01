@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 
 import { App } from "./App";
 import { images } from "./assets/images";
+import { LanguageProvider } from "./content/language";
 import "./styles/tokens.css";
 import "./styles/base.css";
 
@@ -24,6 +25,8 @@ if (!root) {
 
 createRoot(root).render(
   <StrictMode>
-    <App />
+    <LanguageProvider>
+      <App />
+    </LanguageProvider>
   </StrictMode>,
 );

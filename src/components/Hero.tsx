@@ -1,9 +1,11 @@
 import { images } from "../assets/images";
-import { site } from "../content/site";
+import { useLanguage } from "../content/language";
 
 import styles from "./Hero.module.css";
 
 export function Hero() {
+  const { site } = useLanguage();
+
   return (
     <section className={styles.hero} aria-labelledby="hero-title">
       <div className={styles.copy}>

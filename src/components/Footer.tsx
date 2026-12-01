@@ -1,9 +1,11 @@
-import { site } from "../content/site";
+import { useLanguage } from "../content/language";
 import layout from "../styles/layout.module.css";
 
 import styles from "./Footer.module.css";
 
 export function Footer() {
+  const { site } = useLanguage();
+
   return (
     <footer className={styles.footer}>
       <div className={`${layout.inner} ${styles.inner}`}>
@@ -33,7 +35,7 @@ export function Footer() {
           <a
             className={styles.icon}
             href={site.mailto}
-            aria-label={`Email ${site.email}`}
+            aria-label={`${site.emailLabel} ${site.email}`}
           >
             <svg viewBox="0 0 16 16" aria-hidden="true">
               <path

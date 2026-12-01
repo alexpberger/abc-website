@@ -1,10 +1,16 @@
-import { site } from "../content/site";
+import { useLanguage } from "../content/language";
 import layout from "../styles/layout.module.css";
 import section from "../styles/section.module.css";
 
 import styles from "./Contact.module.css";
 
 export function Contact() {
+  const { site } = useLanguage();
+  const citation = site.demo.citation;
+  const demoLead = site.demo.body.endsWith(citation)
+    ? site.demo.body.slice(0, -citation.length)
+    : site.demo.body;
+
   return (
     <section
       className={`${section.block} ${section.ruled}`}
@@ -21,9 +27,9 @@ export function Contact() {
             <hr className={section.rule} />
             <div>
               <p className={`${section.copy} ${styles.copy}`}>
-                {site.demo.body.replace(/citing its sources\.$/, "")}
+                {demoLead}
                 <span className={styles.sameLine}>
-                  citing its sources.{" "}
+                  {citation}{" "}
                   <a
                     className={styles.link}
                     href={site.demo.href}
