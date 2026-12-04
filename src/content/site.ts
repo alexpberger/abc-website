@@ -114,7 +114,7 @@ export const content: Record<Language, SiteContent> = {
     languageLabel: "Sprog",
     navigationLabel: "Sektioner",
     hero: {
-      eyebrow: "Uafhængig Data & AI-konsulent",
+      eyebrow: "Selvstændig Data & AI-konsulent",
       title:
         "AI, der overtager tungt, manuelt vidensarbejde, så det kan spores og stoles på.",
       lead: "Jeg hjælper mellemstore virksomheder med sagsbehandling og backoffice. Når fagfolk bruger for meget tid på at finde, sortere og vurdere information, bygger jeg løsninger, der overtager det arbejde, og sætter dem i produktion.",
@@ -144,7 +144,7 @@ export const content: Record<Language, SiteContent> = {
     introduction: {
       id: "about",
       label: "Om",
-      body: "Jeg er Alex Berger, uafhængig Data & AI-konsulent med mere end 10 års erfaring på tværs af rådgivning, bank, den offentlige sektor og teknologi. Jeg kombinerer konsulenterfaring, produkttænkning og hands\u2011on softwareudvikling. Teknisk arbejder jeg med agentic AI, RAG og MCP. Mit arbejde spænder fra kontrollerede arbejdsgange med LLM-trin til agenter, der arbejder selvstændigt frem mod et defineret resultat. Med AI\u2011assisteret udvikling går det hurtigt at nå en overbevisende prototype. Det svære er den sidste strækning: arkitektur, pålidelighed, evaluering, sikkerhed, governance og adoption. Det er dér, jeg lægger min opmærksomhed, så løsningen når i produktion, skaber reel værdi og bliver ved med at virke.",
+      body: "Jeg er Alex Berger, selvstændig Data & AI-konsulent med mere end 10 års erfaring på tværs af rådgivning, bank, den offentlige sektor og teknologi. Jeg kombinerer konsulenterfaring, produkttænkning og hands\u2011on softwareudvikling. Teknisk arbejder jeg med agentic AI, RAG og MCP. Mit arbejde spænder fra kontrollerede arbejdsgange med LLM-trin til agenter, der arbejder selvstændigt frem mod et defineret resultat. Med AI\u2011assisteret udvikling går det hurtigt at nå en overbevisende prototype. Det svære er den sidste strækning: arkitektur, pålidelighed, evaluering, sikkerhed, governance og adoption. Det er dér, jeg lægger min opmærksomhed, så løsningen når i produktion, skaber reel værdi og bliver ved med at virke.",
       engagement:
         "Jeg kan levere et konkret udviklingsprojekt, arbejde som løbende Data & AI-partner eller bidrage med teknisk ekspertise til et eksisterende team.",
     },
@@ -155,7 +155,7 @@ export const content: Record<Language, SiteContent> = {
         {
           title: "Vurderingsstyrelsen",
           subtitle: "Danske ejendomsvurderinger",
-          body: "Som uafhængig konsulent leverede jeg Data & AI-arbejde for UFST og Vurderingsstyrelsen, byggede og vedligeholdt produktionssoftware, dataarbejdsgange og analyser og blev senere ansat i Vurderingsstyrelsen som Chefkonsulent.",
+          body: "Som selvstændig konsulent leverede jeg Data & AI-løsninger til UFST og Vurderingsstyrelsen. Jeg byggede og vedligeholdt software, dataflows og analyser til brug i driften. Senere blev jeg ansat som chefkonsulent i styrelsen.",
         },
         {
           title: "BearingPoint",
