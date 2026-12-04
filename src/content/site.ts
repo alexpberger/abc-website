@@ -135,7 +135,7 @@ export const content: Record<Language, SiteContent> = {
           body: "Sammenhold med regler, politikker og tidligere sager, og giv en begrundet anbefaling, som en person kan efterprøve og stå inde for.",
         },
         {
-          verb: "Handl",
+          verb: "Udfør",
           object: "i dine systemer",
           body: "Agenter udfører de næste skridt i de systemer, du allerede bruger, med et menneske i loopet, hvor det betyder noget.",
         },
@@ -172,7 +172,7 @@ export const content: Record<Language, SiteContent> = {
     },
     demo: {
       label: "Demo",
-      title: "Et praktisk eksempel",
+      title: "Et konkret eksempel",
       body: "En AI-applikation, der undersøger en fiktiv låneansøgning på tværs af spredte dokumenter og henviser til sine kilder.",
       citation: "og henviser til sine kilder.",
       cta: "Udforsk demoen",
