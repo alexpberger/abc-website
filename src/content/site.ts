@@ -221,7 +221,7 @@ export const content: Record<Language, SiteContent> = {
       eyebrow: "Independent Data & AI consultant",
       title:
         "AI that takes over heavy, manual knowledge work, so it can be traced and trusted.",
-      lead: "I help mid\u2011sized companies with case handling and back\u2011office work. When skilled people spend too much time finding, sorting and assessing information, I build solutions that take on that work and put them into production.",
+      lead: "I help mid\u2011sized Danish companies with case handling and back\u2011office work. When skilled people spend too much time finding, sorting and assessing information, I build solutions that take on that work and put them into production.",
       cta: "Get in touch",
     },
     situations: {
