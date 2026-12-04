@@ -132,12 +132,12 @@ export const content: Record<Language, SiteContent> = {
         {
           verb: "Vurdér",
           object: "og anbefal",
-          body: "Sammenhold med regler, politikker og tidligere sager, og giv en begrundet anbefaling, som en person kan efterprøve og stå inde for.",
+          body: "Sammenhold med regler, politikker og tidligere sager, og giv en anbefaling, som en person kan efterprøve og stå inde for.",
         },
         {
           verb: "Udfør",
           object: "i dine systemer",
-          body: "Agenter udfører de næste skridt i de systemer, du allerede bruger, med et menneske i loopet, hvor det betyder noget.",
+          body: "Udfør de næste skridt i de systemer, du allerede bruger, med et menneske i loopet, hvor det betyder noget.",
         },
       ],
     },
@@ -241,7 +241,7 @@ export const content: Record<Language, SiteContent> = {
         {
           verb: "Act",
           object: "in your systems",
-          body: "Agents carry out the next steps in the systems you already use, with a human in the loop wherever it matters.",
+          body: "Carry out the next steps in the systems you already use, with a human in the loop wherever it matters.",
         },
       ],
     },
