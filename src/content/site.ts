@@ -160,12 +160,12 @@ export const content: Record<Language, SiteContent> = {
         {
           title: "BearingPoint",
           subtitle: "Rådgivning inden for generativ og agentic AI",
-          body: "Rådgav kunder om Data & AI-strategi, løsningsdesign og end\u2011to\u2011end-leverance og byggede production\u2011grade AI-løsninger, der omfatter generativ AI, agentiske systemer, API'er, cloud-integration og applikationsudvikling.",
+          body: "Rådgav kunder om Data & AI-strategi, løsningsdesign og leverance fra start til slut. Byggede produktionsklare AI-løsninger, der omfattede generativ AI, agentiske systemer, API'er, cloud-integration og applikationsudvikling.",
         },
         {
           title: "Nykredit",
           subtitle: "Fra udvikler til Product Owner",
-          body: "Trænede og idriftsatte modeller, der klassificerer dokumenter, udtrækker information og tjekker dokumenter op mod krav, og satte fart på sagsbehandling gennem sikre API'er. Ledte senere Advanced Analytics-teamet som Product Owner.",
+          body: "Trænede og idriftsatte modeller, der klassificerer dokumenter, udtrækker information og tjekker dokumenter op mod krav, så sagsbehandling blev hurtigere gennem sikre API'er. Ledte senere Advanced Analytics-teamet som Product Owner.",
         },
       ],
       certification: shared.certification,
