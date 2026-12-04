@@ -117,7 +117,7 @@ export const content: Record<Language, SiteContent> = {
       eyebrow: "Selvstændig Data & AI-konsulent",
       title:
         "AI, der overtager tungt, manuelt vidensarbejde, så det kan spores og stoles på.",
-      lead: "Jeg hjælper mellemstore virksomheder med sagsbehandling og backoffice. Når fagfolk bruger for meget tid på at finde, sortere og vurdere information, bygger jeg løsninger, der overtager det arbejde, og sætter dem i produktion.",
+      lead: "Jeg hjælper mellemstore virksomheder med sagsbehandling og backoffice. Når fagfolk bruger for meget tid på at finde, sortere og vurdere information, bygger jeg løsninger, der overtager arbejdet, og sætter dem i produktion.",
       cta: "Kontakt mig",
     },
     situations: {
