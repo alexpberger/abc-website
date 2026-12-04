@@ -40,7 +40,6 @@ export function Header() {
             >
               DA
             </button>
-            <span aria-hidden="true">/</span>
             <button
               type="button"
               className={language === "en" ? styles.languageCurrent : undefined}

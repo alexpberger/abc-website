@@ -60,7 +60,21 @@
 .language {
   display: inline-flex;
   align-items: center;
-  gap: 0.35rem;
+  gap: 0.65rem;
+}
+
+.language::before {
+  content: "";
+  width: 1px;
+  height: 0.9em;
+  margin-right: 0.25rem;
+  background: var(--rule);
+}
+
+@media (max-width: 440px) {
+  .language::before {
+    display: none;
+  }
 }
 
 .language button {
@@ -83,10 +97,4 @@
 .language button:focus-visible {
   outline: 1px solid var(--accent);
   outline-offset: 3px;
-}
-
-.language span {
-  color: var(--ink-muted);
-  font-size: 0.95rem;
-  font-weight: 600;
 }
