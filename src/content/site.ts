@@ -182,7 +182,7 @@ export const content: Record<Language, SiteContent> = {
       id: "contact",
       label: "Kontakt",
       title: "Lad os tale sammen",
-      lead: "Har du sagsbehandling eller backoffice, der tager for meget tid fra kvalificerede medarbejdere? Skriv til",
+      lead: "Har du sagsbehandling eller backoffice, der tager for meget tid fra medarbejdere? Skriv til",
       follow: ", eller find mig på",
     },
     footer: {
