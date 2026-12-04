@@ -144,7 +144,7 @@ export const content: Record<Language, SiteContent> = {
     introduction: {
       id: "about",
       label: "Om",
-      body: "Jeg er Alex Berger, selvstændig Data & AI-konsulent med mere end 10 års erfaring på tværs af rådgivning, bank, den offentlige sektor og teknologi. Jeg kombinerer konsulenterfaring, produkttænkning og hands\u2011on softwareudvikling. Teknisk arbejder jeg med agentic AI, RAG og MCP. Mit arbejde spænder fra kontrollerede arbejdsgange med LLM-trin til agenter, der arbejder selvstændigt frem mod et defineret resultat. Med AI\u2011assisteret udvikling går det hurtigt at nå en overbevisende prototype. Det svære er den sidste strækning: arkitektur, pålidelighed, evaluering, sikkerhed, governance og adoption. Det er dér, jeg lægger min opmærksomhed, så løsningen når i produktion, skaber reel værdi og bliver ved med at virke.",
+      body: "Jeg er Alex Berger, selvstændig Data & AI-konsulent med mere end 10 års erfaring på tværs af rådgivning, bank, den offentlige sektor og teknologi. Jeg kombinerer konsulenterfaring, produkttænkning og praktisk softwareudvikling. Teknisk arbejder jeg med agentic AI, RAG og MCP. Mit arbejde spænder fra kontrollerede arbejdsgange med LLM-trin til agenter, der arbejder selvstændigt frem mod et defineret resultat. Med AI-assisteret udvikling går det hurtigt at nå en overbevisende prototype. Det svære er at komme videre derfra: arkitektur, pålidelighed, evaluering, sikkerhed, governance og adoption. Det er den del, jeg fokuserer på, så løsninger kommer i produktion, skaber reel værdi og bliver ved med at virke.",
       engagement:
         "Jeg kan levere et konkret udviklingsprojekt, arbejde som løbende Data & AI-partner eller bidrage med teknisk ekspertise til et eksisterende team.",
     },
